@@ -1,3 +1,3 @@
 void test(){
-    print("test")
+    print("test-1")
   }
